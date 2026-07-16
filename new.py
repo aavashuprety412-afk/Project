@@ -1,0 +1,2 @@
+name = Aavash
+print(name)
